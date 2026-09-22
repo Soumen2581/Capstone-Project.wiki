@@ -9,7 +9,6 @@
   <b>Team 2 — Phoenix</b>
 </div>
 <br/>
----
  
 ## Project Description
  
