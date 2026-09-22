@@ -47,7 +47,7 @@ Improved **consistency**, **scalability**, and reduced **wasted spend** through 
       <img src="https://github.com/Soumen2581/Capstone-Project/raw/master/docs/wiki/team/dhwani-dobariya.jpg" width="200" height="250" alt="Dhwani Dobariya" /><br/>
       <b>Dhwani Dobariya</b><br/>
       (<a href="https://github.com/DhwaniDobariya">DhwaniDobariya</a>)<br/>
-      Team Leader / Product Owner<br/>
+      Team Leader <br/>
       <a href="mailto:dd46109n@pace.edu">dd46109n@pace.edu</a>
     </td>
   </tr>
